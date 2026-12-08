@@ -1,4 +1,4 @@
-### Hi there, I'm Andrea 👋
+### Hi there, I'm Andrea 👋💻💪
 ## Sono un funzionario pubblico, geologo, ingegnere del software e personn trainer!
 
 <!--
