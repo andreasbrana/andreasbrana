@@ -1,5 +1,5 @@
 ### Hi there, I'm Andrea 👋🏛️🌋💻💪
-## Sono un funzionario pubblico, geologo, ingegnere del software e personn trainer!
+## Sono un funzionario pubblico, geologo, ingegnere del software, e personal trainer!
 
 <!--
 **andreasbrana/andreasbrana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
