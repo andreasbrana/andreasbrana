@@ -20,7 +20,7 @@
   <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="32" height="32" alt="Power BI" />&nbsp;
   <!--<img src="https://www.qgis.org/it/styleguide/visual/qgis-icon32.svg" width="32" height="32" alt="QGIS" />&nbsp;&nbsp;-->
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="32" height="32" alt="Matlab" />
   <img src="https://lean-lang.org/static/svg/lean-logo-official-TM-white-2400x900.svg" width="85" height="32" alt="Lean" />
 </p>
