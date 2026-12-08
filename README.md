@@ -1,4 +1,4 @@
-### Hi there, I'm Andrea 👋🏛️🌋💻💪
+### Hi there, I'm Andrea 👋 🏛️ 🌋 💻 💪
 
 ## I'm a public servant, geologist, software engineer, and personal trainer!
 
