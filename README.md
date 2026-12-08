@@ -19,7 +19,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />&nbsp;&nbsp;
-  <img src="https://lean-lang.org/static/svg/lean-logo-official-TM-transparent-2400x900.svg" width="85" height="32" alt="Lean" />
+  <img src="https://lean-lang.org/static/svg/lean-logo-official-TM-white-2400x900.svg" width="85" height="32" alt="Lean" />
 </p>
 
 <!--
