@@ -2,7 +2,7 @@
 
 ## I'm a public servant, geologist, software engineer, and personal trainer!
 
-Head of the Environmental Information System Operational Unit of the Municipality of Pisa.
+I work at the Municipality of Pisa as Head of the Environmental Information System Unit.
 
 ### Languages and Tools:
 
