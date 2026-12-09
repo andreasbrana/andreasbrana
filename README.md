@@ -4,7 +4,7 @@
 
 I currently serve as **Head of the Environmental Information System Unit** at the **Municipality of Pisa** 🇮🇹.
 
-Holding degrees in both **Geology** and **Computer Science**, I focus on the analysis, design, and development of of environmental data pipelines and interoperable public sector systems.
+Holding degrees in both **Geology** and **Computer Science**, I focus on the analysis, design, and development of environmental data pipelines and interoperable public sector systems.
 
 When I'm not bridging earth sciences and code, you'll find me in the gym coaching and training!
 
