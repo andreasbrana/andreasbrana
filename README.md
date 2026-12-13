@@ -15,21 +15,21 @@ When I'm not bridging sustainability and code, you'll find me in the **gym coach
   <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" /></a>&nbsp;&nbsp;
   <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" /></a>&nbsp;&nbsp;
   <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" width="32" height="32" alt=".NET" /></a>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="32" height="32" alt="Azure" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" width="32" height="32" alt="JSON" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="32" height="32" alt="SQL Server" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" />&nbsp;
-  <img src="https://logosandtypes.com/wp-content/uploads/2020/08/sas.svg" width="32" height="32" alt="SAS" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="32" height="32" alt="Power BI" />&nbsp;
-  <!--<img src="https://www.qgis.org/it/styleguide/visual/qgis-icon32.svg" width="32" height="32" alt="QGIS" />&nbsp;&nbsp;-->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="32" height="32" alt="Matlab" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tex/tex-original.svg" width="32" height="32" alt="TEX" />
-  <img src="https://lean-lang.org/static/svg/lean-logo-official-TM-white-2400x900.svg" width="85" height="32" alt="Lean" />
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="32" height="32" alt="Azure" /></a>&nbsp;&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" /></a>&nbsp;&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" /></a>&nbsp;&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="32" height="32" alt="JavaScript" /></a>&nbsp;&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/json/json-original.svg" width="32" height="32" alt="JSON" /></a>&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="32" height="32" alt="SQL Server" /></a>&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="32" height="32" alt="PostgreSQL" /></a>&nbsp;
+  <a href="#top"><img src="https://logosandtypes.com/wp-content/uploads/2020/08/sas.svg" width="32" height="32" alt="SAS" /></a>
+  <a href="#top"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="32" height="32" alt="Power BI" /></a>&nbsp;
+  <a href="#top"><img src="https://www.qgis.org/it/styleguide/visual/qgis-icon32.svg" width="32" height="32" alt="QGIS" /></a>&nbsp;&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" /></a>&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="32" height="32" alt="GitHub" /></a>&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" width="32" height="32" alt="Matlab" /></a>&nbsp;
+  <a href="#top"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tex/tex-original.svg" width="32" height="32" alt="TEX" /></a>
+  <a href="#top"><img src="https://lean-lang.org/static/svg/lean-logo-official-TM-white-2400x900.svg" width="85" height="32" alt="Lean" /></a>
 </p>
 
 <!--
