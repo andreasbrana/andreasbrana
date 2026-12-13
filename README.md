@@ -1,6 +1,6 @@
 ### Hi there, I'm Andrea 👋 🏛️ 🌋 💻 💪
 
-## Public Servant, Geologist, Software Engineer & Personal Trainer
+## Public Sector Manager, Geologist, Software Engineer & Personal Trainer
 
 I currently serve as **Head of the Environmental Information System Unit** at the **Municipality of Pisa** 🇮🇹.
 
