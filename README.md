@@ -11,7 +11,7 @@ When I'm not bridging sustainability and code, you'll find me in the **gym coach
 ### Languages and Tools:
 
 <p align="left">
-  <a href="https://visualstudio.microsoft.com/" target="_blank">
+  <a href="https://visualstudio.microsoft.com/">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-plain.svg" width="32" height="32" alt="Visual Studio" />
   </a>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" width="32" height="32" alt="C#" />&nbsp;&nbsp;
